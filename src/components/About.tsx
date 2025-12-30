@@ -6,7 +6,7 @@ import officeReception from "@/assets/property-1.jpg";
 export const About = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
-     
+
   return (
     <section id="about" className="section-padding bg-charcoal-dark">
       <div className="container-luxury">
@@ -32,9 +32,9 @@ export const About = () => {
             <div className="absolute -bottom-6 -right-6 bg-primary text-primary-foreground p-6 rounded-lg shadow-lg hidden md:block">
               <p className="text-4xl font-heading font-bold">10+</p>
               <p className="text-sm font-medium">Years of Trust</p>
-            </div>       
+            </div>
           </motion.div>
-      
+
           {/* Content */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
@@ -89,7 +89,7 @@ export const About = () => {
             </div>
           </motion.div>       
         </div>
-      </div>
+      </div>      
     </section>
   );
 };
